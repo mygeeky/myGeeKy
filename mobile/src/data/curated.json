@@ -1,58 +1,7 @@
 {
- "version": "2026-11-23T12:41:34Z",
+ "version": "2026-12-01T21:05:02Z",
  "about": "Lists curated by myGeeKy's maker. Each myGeeKy matches them to you on your own computer. Anything with a deadline disappears after it. See curated-README.md next to this file.",
  "jobs": [
-  {
-   "id": "nibio-norwegian-institute-of-bioeconomy-research-researcher-2026",
-   "title": "Researcher - AI for Forestry",
-   "url": "https://euraxess.ec.europa.eu/jobs/472462",
-   "keywords": [
-    "artificial intelligence",
-    "deep learning",
-    "computer vision",
-    "lidar",
-    "forestry",
-    "remote sensing"
-   ],
-   "summary": "NIBIO seeks a Research Scientist to lead development and implementation of AI models for forestry, including deep learning for LiDAR, imagery and multimodal sensor data. The permanent full-time position is based at NIBIO's headquarters in Ås, Norway.",
-   "deadline": "2026-11-30",
-   "org": "NIBIO - Norwegian Institute of Bioeconomy Research",
-   "place": "Ås, Norway",
-   "type": "job",
-   "remote": false,
-   "translations": {
-    "ar": {
-     "name": "العربية",
-     "rtl": true,
-     "title": "باحث - الذكاء الاصطناعي للغابات",
-     "summary": "يبحث NIBIO عن عالم باحث لقيادة تطوير وتنفيذ نماذج الذكاء الاصطناعي للغابات، بما في ذلك التعلم العميق لـ LiDAR والصور والبيانات الحسية متعددة الوسائط. الوظيفة دائمة بدوام كامل ومقرها في المقر الرئيسي لـ NIBIO في Ås، النرويج."
-    },
-    "fr": {
-     "name": "Français",
-     "rtl": false,
-     "title": "Chercheur - IA pour la foresterie",
-     "summary": "NIBIO recherche un chercheur scientifique pour diriger le développement et la mise en œuvre de modèles d'IA pour la foresterie, y compris l'apprentissage profond pour LiDAR, l'imagerie et les données de capteurs multimodaux. Le poste permanent à temps plein est basé au siège de NIBIO à Ås, en Norvège."
-    },
-    "de": {
-     "name": "Deutsch",
-     "rtl": false,
-     "title": "Forscher - KI für Forstwirtschaft",
-     "summary": "NIBIO sucht einen Research Scientist, um die Entwicklung und Implementierung von KI-Modellen für die Forstwirtschaft zu leiten, einschließlich Deep Learning für LiDAR, Bildgebung und multimodale Sensordaten. Die unbefristete Vollzeitstelle ist am Hauptsitz von NIBIO in Ås, Norwegen, angesiedelt."
-    },
-    "es": {
-     "name": "Español",
-     "rtl": false,
-     "title": "Investigador - IA para silvicultura",
-     "summary": "NIBIO busca un científico investigador para liderar el desarrollo e implementación de modelos de IA para la silvicultura, incluido el aprendizaje profundo para LiDAR, imágenes y datos de sensores multimodales. El puesto permanente a tiempo completo tiene su base en la sede de NIBIO en Ås, Noruega."
-    },
-    "zh": {
-     "name": "中文",
-     "rtl": false,
-     "title": "研究员 - 林业人工智能",
-     "summary": "NIBIO 寻求一名研究科学家，领导林业人工智能模型的开发和实施，包括用于 LiDAR、影像和多模态传感器数据的深度学习。该永久全职职位位于挪威 Ås 的 NIBIO 总部。"
-    }
-   }
-  },
   {
    "id": "university-of-california-los-angeles-postdoctoral-scholar-in-2026",
    "title": "Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics",
@@ -260,67 +209,6 @@
   }
  ],
  "funding": [
-  {
-   "id": "kungliga-vetenskapsakademien-kva-the-royal-swedish-academy-o-2026",
-   "title": "JSPS international fellowships for research in Japan (short-term | social science, natural science, humanities | Sweden)",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/jsps-international-fellowships-research-japan-short-term-social-science-natural",
-   "keywords": [
-    "jsps",
-    "fellowship",
-    "japan",
-    "research",
-    "natural sciences",
-    "social sciences",
-    "humanities"
-   ],
-   "summary": "The JSPS international fellowships for research in Japan (short-term) from the Kungliga Vetenskapsakademien (KVA), The Royal Swedish Academy of Sciences, in collaboration with the Japan Society for the Promotion of Science (JSPS), support Swedish pre-/post-doctoral researchers to conduct cooperative research under the guidance of their hosts cooperative research with leading research groups in uni",
-   "deadline": "2026-11-30",
-   "org": "Kungliga Vetenskapsakademien (KVA), The Royal Swedish Academy of Sciences",
-   "who": "Swedish pre-/post-doctoral researchers",
-   "amount": "stipend of up to 362,000 JPY/month for up to 12 months, plus",
-   "translations": {
-    "ar": {
-     "name": "العربية",
-     "rtl": true,
-     "title": "زمالات JSPS الدولية للبحث في اليابان (قصيرة الأجل | العلوم الاجتماعية، العلوم الطبيعية، العلوم الإنسانية | السويد)",
-     "summary": "زمالات JSPS الدولية للبحث في اليابان (قصيرة الأجل) من Kungliga Vetenskapsakademien (KVA)، الأكاديمية الملكية السويدية للعلوم، بالتعاون مع جمعية اليابان لتشجيع العلوم (JSPS)، تدعم الباحثين السويديين قبل/بعد الدكتوراه لإجراء بحث تعاوني تحت إشراف مضيفيهم بحث تعاوني مع مجموعات بحثية رائدة في الجامعات",
-     "who": "باحثون سويديون قبل/بعد الدكتوراه",
-     "amount": "بدل يصل إلى 362,000 JPY/شهريًا لمدة تصل إلى 12 شهرًا، بالإضا"
-    },
-    "fr": {
-     "name": "Français",
-     "rtl": false,
-     "title": "Bourses internationales JSPS pour la recherche au Japon (court terme | sciences sociales, sciences naturelles, sciences humaines | Suède)",
-     "summary": "Les bourses internationales JSPS pour la recherche au Japon (court terme) de la Kungliga Vetenskapsakademien (KVA), l'Académie royale des sciences de Suède, en collaboration avec la Japan Society for the Promotion of Science (JSPS), soutiennent les chercheurs suédois pré-/post-doctoraux pour mener une recherche coopérative sous la direction de leurs hôtes, une recherche coopérative avec des groupe",
-     "who": "Chercheurs suédois pré-/post-doctoraux",
-     "amount": "allocation allant jusqu'à 362 000 JPY/mois pour une durée ma"
-    },
-    "de": {
-     "name": "Deutsch",
-     "rtl": false,
-     "title": "JSPS internationale Fellowships für Forschung in Japan (kurzfristig | Sozialwissenschaft, Naturwissenschaft, Geisteswissenschaft | Schweden)",
-     "summary": "Die JSPS internationalen Fellowships für Forschung in Japan (kurzfristig) der Kungliga Vetenskapsakademien (KVA), der Königlich Schwedischen Akademie der Wissenschaften, in Zusammenarbeit mit der Japan Society for the Promotion of Science (JSPS), unterstützen schwedische Prä-/Postdoktoranden, um kooperative Forschung unter der Anleitung ihrer Gastgeber durchzuführen, kooperative Forschung mit führ",
-     "who": "Schwedische Prä-/Postdoktoranden",
-     "amount": "Stipendium von bis zu 362.000 JPY/Monat für bis zu 12 Monate"
-    },
-    "es": {
-     "name": "Español",
-     "rtl": false,
-     "title": "Becas internacionales JSPS para investigación en Japón (corto plazo | ciencias sociales, ciencias naturales, humanidades | Suecia)",
-     "summary": "Las becas internacionales JSPS para investigación en Japón (corto plazo) de la Kungliga Vetenskapsakademien (KVA), la Real Academia Sueca de Ciencias, en colaboración con la Japan Society for the Promotion of Science (JSPS), apoyan a investigadores suecos pre-/post-doctorales para realizar investigación cooperativa bajo la guía de sus anfitriones, investigación cooperativa con grupos de investigac",
-     "who": "Investigadores suecos pre-/post-doctorales",
-     "amount": "estipendio de hasta 362,000 JPY/mes por hasta 12 meses, más"
-    },
-    "zh": {
-     "name": "中文",
-     "rtl": false,
-     "title": "JSPS国际奖学金赴日本研究（短期 | 社会科学、自然科学、人文科学 | 瑞典）",
-     "summary": "JSPS国际奖学金赴日本研究（短期）由Kungliga Vetenskapsakademien (KVA)，瑞典皇家科学院，与日本学术振兴会 (JSPS) 合作，支持瑞典博士前/博士后研究人员在其导师指导下进行合作研究，与大学领先研究小组的合作研究",
-     "who": "瑞典博士前/博士后研究人员",
-     "amount": "每月最高362,000日元的津贴，最长12个月，外加"
-    }
-   }
-  },
   {
    "id": "embo-postdoctoral-fellowships-2027",
    "title": "Postdoctoral Fellowships",
