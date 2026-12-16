@@ -1,58 +1,7 @@
 {
- "version": "2026-12-01T21:05:02Z",
+ "version": "2026-12-16T14:23:42Z",
  "about": "Lists curated by myGeeKy's maker. Each myGeeKy matches them to you on your own computer. Anything with a deadline disappears after it. See curated-README.md next to this file.",
  "jobs": [
-  {
-   "id": "university-of-california-los-angeles-postdoctoral-scholar-in-2026",
-   "title": "Postdoctoral Scholar in Visual System Neurobiology & Multi-Omics",
-   "url": "https://www.nature.com/naturecareers/job/12864661/postdoctoral-scholar-in-visual-system-neurobiology-and-multi-omics/?LinkSource=PremiumListing",
-   "keywords": [
-    "single-cell multiomics",
-    "spatial transcriptomics",
-    "bioinformatics",
-    "functional genomics",
-    "neuroscience",
-    "computational modeling"
-   ],
-   "summary": "A fully funded Postdoctoral Scholar position supported by recent NIH awards is available in the The Peng Lab (Department of Ophthalmology, UCLA). The lab combines single-cell multiomics, cell-surface proteomics, viral vector engineering, and computational modeling to decode the development, circuit organization, and degeneration of the visual system.",
-   "deadline": "2026-12-15",
-   "org": "University of California Los Angeles",
-   "place": "Los Angeles, California",
-   "type": "postdoc",
-   "remote": false,
-   "translations": {
-    "ar": {
-     "name": "العربية",
-     "rtl": true,
-     "title": "باحث ما بعد الدكتوراه في علم الأعصاب البصري والمتعدد الأوميات",
-     "summary": "يتوفر منصب باحث ما بعد الدكتوراه ممول بالكامل بدعم من جوائز NIH الأخيرة في مختبر Peng (قسم طب العيون، UCLA). يجمع المختبر بين single-cell multiomics، وproteomics لسطح الخلية، وهندسة النواقل الفيروسية، والنمذجة الحسابية لفك شفرة تطور الجهاز البصري، وتنظيم الدوائر، والتنكس."
-    },
-    "fr": {
-     "name": "Français",
-     "rtl": false,
-     "title": "Chercheur postdoctoral en neurobiologie du système visuel et multi-omique",
-     "summary": "Un poste de chercheur postdoctoral entièrement financé, soutenu par de récentes subventions NIH, est disponible dans le Peng Lab (Département d'ophtalmologie, UCLA). Le laboratoire combine single-cell multiomics, protéomique de surface cellulaire, ingénierie de vecteurs viraux et modélisation computationnelle pour décoder le développement, l'organisation des circuits et la dégénérescence du systèm"
-    },
-    "de": {
-     "name": "Deutsch",
-     "rtl": false,
-     "title": "Postdoktorand in Neurobiologie des visuellen Systems & Multi-Omics",
-     "summary": "Eine voll finanzierte Postdoktorandenstelle, unterstützt durch aktuelle NIH-Förderungen, ist im Peng Lab (Abteilung für Augenheilkunde, UCLA) verfügbar. Das Labor kombiniert single-cell multiomics, Zelloberflächenproteomik, virale Vektorentechnik und computergestützte Modellierung, um die Entwicklung, Schaltkreisorganisation und Degeneration des visuellen Systems zu entschlüsseln."
-    },
-    "es": {
-     "name": "Español",
-     "rtl": false,
-     "title": "Investigador postdoctoral en neurobiología del sistema visual y multi-ómica",
-     "summary": "Una posición de investigador postdoctoral totalmente financiada, respaldada por recientes subvenciones de los NIH, está disponible en el Peng Lab (Departamento de Oftalmología, UCLA). El laboratorio combina single-cell multiomics, proteómica de superficie celular, ingeniería de vectores virales y modelado computacional para decodificar el desarrollo, la organización de circuitos y la degeneración "
-    },
-    "zh": {
-     "name": "中文",
-     "rtl": false,
-     "title": "视觉系统神经生物学与多组学博士后学者",
-     "summary": "Peng Lab（加州大学洛杉矶分校眼科系）现有一个由近期NIH奖项全额资助的博士后学者职位。该实验室结合single-cell multiomics、细胞表面蛋白质组学、病毒载体工程和计算建模，以解码视觉系统的发育、回路组织和退化。"
-    }
-   }
-  },
   {
    "id": "university-of-essex-phd-studentship-virome-dynamics-and-vira-2026",
    "title": "PhD Studentship: Virome Dynamics and Viral Discovery in Rehabilitated Bats Revealed by Longitudinal Metagenomics",
