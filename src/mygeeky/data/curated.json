@@ -1,58 +1,7 @@
 {
- "version": "2026-12-16T14:23:42Z",
+ "version": "2026-12-17T09:50:54Z",
  "about": "Lists curated by myGeeKy's maker. Each myGeeKy matches them to you on your own computer. Anything with a deadline disappears after it. See curated-README.md next to this file.",
  "jobs": [
-  {
-   "id": "university-of-essex-phd-studentship-virome-dynamics-and-vira-2026",
-   "title": "PhD Studentship: Virome Dynamics and Viral Discovery in Rehabilitated Bats Revealed by Longitudinal Metagenomics",
-   "url": "https://www.jobs.ac.uk/job/DTG073/phd-studentship-virome-dynamics-and-viral-discovery-in-rehabilitated-bats-revealed-by-longitudinal-metagenomics",
-   "keywords": [
-    "metagenomics",
-    "virome",
-    "viral genomics",
-    "bioinformatics",
-    "ecology",
-    "wildlife"
-   ],
-   "summary": "A fully-funded ARIES PhD studentship at the University of Essex providing a longitudinal view of virome dynamics during bat rehabilitation using shotgun metagenomic sequencing and bioinformatic and ecological analyses.",
-   "deadline": "2026-12-16",
-   "org": "University of Essex",
-   "place": "Essex, United Kingdom",
-   "type": "phd",
-   "remote": false,
-   "translations": {
-    "ar": {
-     "name": "العربية",
-     "rtl": true,
-     "title": "منحة دكتوراه: ديناميكيات الفيروم واكتشاف الفيروسات في الخفافيش المعاد تأهيلها بالكشف عنها بواسطة الميتاجينوميات الطولية",
-     "summary": "منحة دكتوراه ARIES ممولة بالكامل في جامعة إسكس توفر رؤية طولية لديناميكيات الفيروم أثناء إعادة تأهيل الخفافيش باستخدام تسلسل الميتاجينومي الشامل والتحليلات المعلوماتية الحيوية والبيئية."
-    },
-    "fr": {
-     "name": "Français",
-     "rtl": false,
-     "title": "Doctorat : Dynamique du virome et découverte virale chez les chauves-souris réhabilitées révélées par métagénomique longitudinale",
-     "summary": "Une bourse de doctorat ARIES entièrement financée à l'Université d'Essex offrant une vue longitudinale de la dynamique du virome pendant la réhabilitation des chauves-souris en utilisant le séquençage métagénomique shotgun et des analyses bioinformatiques et écologiques."
-    },
-    "de": {
-     "name": "Deutsch",
-     "rtl": false,
-     "title": "PhD-Stipendium: Virom-Dynamik und Virusentdeckung bei rehabilitierten Fledermäusen durch longitudinale Metagenomik",
-     "summary": "Ein vollfinanziertes ARIES PhD-Stipendium an der University of Essex, das einen longitudinalen Blick auf die Virom-Dynamik während der Fledermausrehabilitation mittels Shotgun-Metagenom-Sequenzierung und bioinformatischen und ökologischen Analysen bietet."
-    },
-    "es": {
-     "name": "Español",
-     "rtl": false,
-     "title": "Doctorado: Dinámica del viroma y descubrimiento viral en murciélagos rehabilitados revelado por metagenómica longitudinal",
-     "summary": "Una beca de doctorado ARIES totalmente financiada en la University of Essex que proporciona una visión longitudinal de la dinámica del viroma durante la rehabilitación de murciélagos utilizando secuenciación metagenómica shotgun y análisis bioinformáticos y ecológicos."
-    },
-    "zh": {
-     "name": "中文",
-     "rtl": false,
-     "title": "博士研究生奖学金：纵向宏基因组学揭示康复蝙蝠的病毒组动态和病毒发现",
-     "summary": "埃塞克斯大学提供全额资助的ARIES博士研究生奖学金，利用鸟枪法宏基因组测序以及生物信息学和生态学分析，提供蝙蝠康复期间病毒组动态的纵向视图。"
-    }
-   }
-  },
   {
    "id": "memorial-sloan-kettering-cancer-center-postdoctoral-fellow-c-2026",
    "title": "Postdoctoral Fellow, Computational Immuno-Oncology and Immune-Related Adverse Events",
