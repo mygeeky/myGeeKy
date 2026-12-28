@@ -1,59 +1,7 @@
 {
- "version": "2026-12-17T09:50:54Z",
+ "version": "2026-12-28T11:30:11Z",
  "about": "Lists curated by myGeeKy's maker. Each myGeeKy matches them to you on your own computer. Anything with a deadline disappears after it. See curated-README.md next to this file.",
  "jobs": [
-  {
-   "id": "memorial-sloan-kettering-cancer-center-postdoctoral-fellow-c-2026",
-   "title": "Postdoctoral Fellow, Computational Immuno-Oncology and Immune-Related Adverse Events",
-   "url": "https://www.nature.com/naturecareers/job/12865115/postdoctoral-fellow-computational-immuno-oncology-and-immune-related-adverse-events-/?LinkSource=PremiumListing",
-   "keywords": [
-    "computational biology",
-    "immuno-oncology",
-    "cancer genomics",
-    "statistical genetics",
-    "natural language processing",
-    "gwas",
-    "bioinformatics"
-   ],
-   "summary": "A postdoctoral fellow position in the Reznik Laboratory within MSK's Computational Oncology Service, investigating immune-related adverse events from cancer immunotherapy using large-scale multimodal datasets including clinical text, germline genetics, and outcomes.",
-   "deadline": "2026-12-27",
-   "org": "Memorial Sloan Kettering Cancer Center",
-   "place": "New York City, New York (US)",
-   "type": "postdoc",
-   "remote": false,
-   "translations": {
-    "ar": {
-     "name": "العربية",
-     "rtl": true,
-     "title": "زميل ما بعد الدكتوراه، علم المناعة الحسابي للأورام والأحداث الضائرة المرتبطة بالمناعة",
-     "summary": "وظيفة زميل ما بعد الدكتوراه في مختبر Reznik ضمن خدمة الأورام الحسابية في MSK، للتحقيق في الأحداث الضائرة المرتبطة بالمناعة الناتجة عن العلاج المناعي للسرطان باستخدام مجموعات بيانات متعددة الوسائط واسعة النطاق تشمل النصوص السريرية، وعلم الوراثة الجرثومي، والنتائج."
-    },
-    "fr": {
-     "name": "Français",
-     "rtl": false,
-     "title": "Boursier postdoctoral, immuno-oncologie computationnelle et événements indésirables liés au système immunitaire",
-     "summary": "Un poste de boursier postdoctoral au sein du laboratoire Reznik dans le service d'oncologie computationnelle de MSK, étudiant les événements indésirables liés au système immunitaire de l'immunothérapie du cancer à l'aide d'ensembles de données multimodales à grande échelle, notamment des textes cliniques, la génétique germinale et les résultats."
-    },
-    "de": {
-     "name": "Deutsch",
-     "rtl": false,
-     "title": "Postdoktorand, computergestützte Immunonkologie und immunbedingte unerwünschte Ereignisse",
-     "summary": "Eine Postdoktorandenstelle im Reznik-Labor innerhalb des Computational Oncology Service von MSK, die immunbedingte unerwünschte Ereignisse der Krebstherapie mittels großer multimodaler Datensätze, einschließlich klinischem Text, Keimbahngenetik und Ergebnissen, untersucht."
-    },
-    "es": {
-     "name": "Español",
-     "rtl": false,
-     "title": "Becario postdoctoral, inmuno-oncología computacional y eventos adversos relacionados con el sistema inmunitario",
-     "summary": "Un puesto de becario postdoctoral en el laboratorio Reznik dentro del Servicio de Oncología Computacional de MSK, que investiga eventos adversos relacionados con el sistema inmunitario de la inmunoterapia contra el cáncer utilizando conjuntos de datos multimodales a gran escala, incluidos textos clínicos, genética germinal y resultados."
-    },
-    "zh": {
-     "name": "中文",
-     "rtl": false,
-     "title": "博士后研究员，计算免疫肿瘤学与免疫相关不良事件",
-     "summary": "MSK计算肿瘤学服务部Reznik实验室的博士后研究员职位，利用大规模多模态数据集（包括临床文本、种系遗传学和结局）研究癌症免疫治疗的免疫相关不良事件。"
-    }
-   }
-  },
   {
    "id": "china-national-center-for-bioinformation-china-national-cent-2027",
    "title": "China National Center for Bioinformation Announces Global Recruitment for High-Level Talents",
